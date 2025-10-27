@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+}
+.container {
+    width: 90%;
+    margin: auto;
+    border: 2px solid #ccc;
+    padding: 10px;
+}
+header, footer {
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 15px;
+    border-radius: 5px;
+}
+nav {
+    float: left;
+    width: 20%;
+    background-color: #e0e0e0;
+    padding: 10px;
+}
+.content {
+    float: left;
+    width: 55%;
+    padding: 15px;
+}
+aside {
+    float: right;
+    width: 20%;
+    background-color: #f9f9f9;
+    padding: 10px;
+}
+footer {
+    clear: both;
+    margin-top: 10px;
+}
